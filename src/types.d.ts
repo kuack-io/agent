@@ -358,14 +358,7 @@ type GPUFilterMode = "nearest" | "linear";
 type GPUMipmapFilterMode = "nearest" | "linear";
 
 type GPUCompareFunction =
-  | "never"
-  | "less"
-  | "equal"
-  | "less-equal"
-  | "greater"
-  | "not-equal"
-  | "greater-equal"
-  | "always";
+  "never" | "less" | "equal" | "less-equal" | "greater" | "not-equal" | "greater-equal" | "always";
 
 interface GPUBindGroupLayoutDescriptor {
   label?: string;
@@ -548,14 +541,7 @@ interface GPUStencilFaceState {
 }
 
 type GPUStencilOperation =
-  | "keep"
-  | "zero"
-  | "replace"
-  | "invert"
-  | "increment-clamp"
-  | "decrement-clamp"
-  | "increment-wrap"
-  | "decrement-wrap";
+  "keep" | "zero" | "replace" | "invert" | "increment-clamp" | "decrement-clamp" | "increment-wrap" | "decrement-wrap";
 
 interface GPUMultisampleState {
   count?: number;
